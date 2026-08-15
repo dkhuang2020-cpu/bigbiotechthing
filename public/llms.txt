@@ -1,0 +1,16 @@
+# ProteinTunes
+
+> ProteinTunes sonifies protein and DNA sequences so researchers can hear molecular patterns, mutations, and structural repeats through music.
+
+Each of the 20 standard amino acids is mapped to a unique musical note (spaced a minor third apart from C2 to G6, ordered by hydrophobicity). Playing a sequence turns the protein into a melody whose repeats and mutations become audible.
+
+## Pages
+
+- [Home](/): Overview of protein sonification, interactive demo of hemoglobin, GFP, and the SARS-CoV-2 spike RBD.
+- [Protein Library](/library): Browse and listen to famous proteins rendered as music.
+- [Upload Protein](/upload): Paste a DNA or protein sequence and hear it sonified in the browser.
+- [Compare Proteins](/compare): Side-by-side sonification of two sequences to spot differences by ear.
+- [Amino Acid Note Chart](/chart): The fixed amino-acid-to-note mapping.
+- [About the Science](/science): Biology and acoustics behind sonification.
+- [Mutation Study](/study): Two-part experiment on visual vs audio DNA mutation detection.
+- [Memory Study](/memory-study): Two-part experiment on visual vs audio memory of sequences.

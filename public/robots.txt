@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://proteinsonification.lovable.app/sitemap.xml
